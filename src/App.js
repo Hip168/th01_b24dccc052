@@ -1,23 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import TodoList from "./TodoList";
+import ColorPicker from "./ColorBox";
+import CartApp from "./CartApp";
+import PostApp from "./PostApp";
+import QuizApp from "./QuizApp";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{padding: 20}}>
+      <div style={{fontSize: 22, fontWeight: "bold"}}>Bài thực hành 01:</div>
+      <hr />
+      <TodoList />
+      <hr />
+      <ColorPicker />
+      <hr />
+      <CartApp />
+      <hr />
+      <PostApp />
+      <hr />
+      <QuizApp />
     </div>
   );
 }
